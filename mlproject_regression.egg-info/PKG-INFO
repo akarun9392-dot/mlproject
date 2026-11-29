@@ -1,4 +1,4 @@
-Metadata-Version: 2.4
+Metadata-Version: 2.1
 Name: mlproject_regression
 Version: 0.0.1
 Author: Arun
@@ -7,6 +7,4 @@ Requires-Dist: numpy
 Requires-Dist: pandas
 Requires-Dist: matplotlib
 Requires-Dist: seaborn
-Dynamic: author
-Dynamic: author-email
-Dynamic: requires-dist
+Requires-Dist: sys
