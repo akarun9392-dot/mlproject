@@ -1,5 +1,13 @@
-numpy
 pandas
-matplotlib
+numpy
 seaborn
-sys
+matplotlib
+scikit-learn
+catboost
+xgboost
+Flask
+streamlit
+dull
+scipy
+dill
+streamlit
