@@ -1,4 +1,4 @@
-from python 3.11.9
+FROM python:3.11.9
 
 WORKDIR /app
 
@@ -6,7 +6,7 @@ COPY . .
 
 RUN pip install --upgrade pip
 
-PIP install -r requirements.txt
+RUN pip install -r requirements.txt
 
 EXPOSE 8501
 
